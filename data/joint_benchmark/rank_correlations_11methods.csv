@@ -1,0 +1,65 @@
+set,metric,cond_a,cond_b,n_methods,kendall_tau,p_value,ci_lo,ci_hi,loo_min,loo_min_drop,loo_max,loo_max_drop
+9,tpr@0.01,crop_mask,crop,9,0.2778,0.3585,-0.5,0.875,0.0714,dwtdct,0.5,pixelseal
+9,tpr@0.01,crop_mask,aspect_crop,9,0.1409,0.6002,-0.6667,0.8444,-0.0714,dwtdct,0.4001,pixelseal
+9,tpr@0.01,crop_mask,pad,9,0.1667,0.6122,-0.5862,0.7419,-0.0714,dwtdct,0.3571,pixelseal
+9,tpr@0.01,crop_mask,shift,9,0.0282,0.9165,-0.7037,0.6774,-0.2546,dwtdct,0.2143,pixelseal
+9,tpr@0.01,crop,zoom,9,0.8889,0.0002,0.6129,1.0,0.8571,cin,0.9286,guidance_vs
+9,tpr@0.01,crop,aspect_crop,9,0.8733,0.0012,0.5861,1.0,0.8365,guidance_vs,0.9286,cin
+9,tpr@0.01,crop,pad,9,0.7778,0.0024,0.3125,1.0,0.7143,cin,0.8571,hidden
+9,tpr@0.01,crop,shift,9,0.7043,0.0088,0.1846,1.0,0.6183,cin,0.9092,wam
+9,bit_acc,crop_mask,crop,9,0.2778,0.3585,-0.375,0.7391,0.0714,wam,0.4286,cin
+9,bit_acc,crop_mask,aspect_crop,9,0.2222,0.4767,-0.4815,0.7931,0.0,wam,0.5,cin
+9,bit_acc,crop_mask,pad,9,0.2222,0.4767,-0.3333,0.6774,0.1429,dwtdct,0.3571,cin
+9,bit_acc,crop_mask,shift,9,0.1111,0.7614,-0.5,0.625,-0.0714,dwtdct,0.2143,cin
+9,bit_acc,crop,zoom,9,0.8889,0.0002,0.6129,1.0,0.8571,cin,0.9286,hidden
+9,bit_acc,crop,aspect_crop,9,0.8333,0.0009,0.4483,1.0,0.7857,guidance_vs,0.9286,cin
+9,bit_acc,crop,pad,9,0.7222,0.0059,0.25,1.0,0.6429,cin,0.8571,hidden
+9,bit_acc,crop,shift,9,0.7222,0.0059,0.25,1.0,0.6429,cin,0.9286,wam
+9,tpr@0.001,crop_mask,crop,9,0.2222,0.4767,-0.625,0.871,0.0,dwtdct,0.4286,pixelseal
+9,tpr@0.001,crop_mask,aspect_crop,9,0.1111,0.7614,-0.6129,0.7604,-0.0714,dwtdct,0.3571,pixelseal
+9,tpr@0.001,crop_mask,pad,9,0.1111,0.7614,-0.6875,0.6877,-0.1429,dwtdct,0.2857,pixelseal
+9,tpr@0.001,crop_mask,shift,9,-0.0282,0.9165,-0.7931,0.6129,-0.3273,dwtdct,0.1429,pixelseal
+9,tpr@0.001,crop,zoom,9,0.8333,0.0009,0.5625,1.0,0.7857,cin,0.8571,guidance_vs
+9,tpr@0.001,crop,aspect_crop,9,0.7778,0.0024,0.4375,1.0,0.7143,guidance_vs,0.8571,cin
+9,tpr@0.001,crop,pad,9,0.7778,0.0024,0.3125,1.0,0.7143,cin,0.8571,hidden
+9,tpr@0.001,crop,shift,9,0.7043,0.0088,0.1846,1.0,0.6183,cin,0.9092,wam
+11,tpr@0.01,crop_mask,crop,11,0.1273,0.6481,-0.52,0.7085,-0.0667,dwtdct,0.2889,pixelseal
+11,tpr@0.01,crop_mask,aspect_crop,11,0.1468,0.5322,-0.4894,0.7447,-0.0222,dwtdct,0.3596,pixelseal
+11,tpr@0.01,crop_mask,pad,11,0.0545,0.8793,-0.5653,0.6,-0.1556,dwtdct,0.2,pixelseal
+11,tpr@0.01,crop_mask,shift,11,-0.1101,0.6394,-0.7436,0.4783,-0.3596,dwtdct,0.0222,pixelseal
+11,tpr@0.01,crop,zoom,11,0.9273,0.0,0.75,1.0,0.9111,cin,0.9556,guidance_vs
+11,tpr@0.01,crop,aspect_crop,11,0.8074,0.0006,0.52,1.0,0.7641,hidden,0.854,gaussian_shading
+11,tpr@0.01,crop,pad,11,0.7818,0.0003,0.4509,1.0,0.7333,cin,0.8222,guidance_vs
+11,tpr@0.01,crop,shift,11,0.734,0.0018,0.3791,1.0,0.6742,dwtdct,0.854,wam
+11,bit_acc,crop_mask,crop,10,0.1556,0.6007,-0.5239,0.65,-0.0556,wam,0.2778,cin
+11,bit_acc,crop_mask,aspect_crop,10,0.1111,0.7275,-0.55,0.6757,-0.1111,wam,0.3333,cin
+11,bit_acc,crop_mask,pad,10,0.1111,0.7275,-0.5122,0.55,0.0,dwtdct,0.2222,cin
+11,bit_acc,crop_mask,shift,10,0.0667,0.8618,-0.5263,0.5677,-0.1111,dwtdct,0.1667,pixelseal
+11,bit_acc,crop,zoom,10,0.9111,0.0,0.6923,1.0,0.8889,cin,0.9444,hidden
+11,bit_acc,crop,aspect_crop,10,0.8667,0.0001,0.561,1.0,0.8333,gaussian_shading,0.9444,cin
+11,bit_acc,crop,pad,10,0.7778,0.0009,0.3659,1.0,0.7222,cin,0.8889,hidden
+11,bit_acc,crop,shift,10,0.7333,0.0022,0.3684,1.0,0.6667,guidance_vs,0.8889,wam
+11,tpr@0.001,crop_mask,crop,11,0.2,0.4454,-0.451,0.76,0.0222,dwtdct,0.3333,pixelseal
+11,tpr@0.001,crop_mask,aspect_crop,11,0.2,0.4454,-0.4043,0.7392,0.0667,dwtdct,0.3778,pixelseal
+11,tpr@0.001,crop_mask,pad,11,0.0909,0.7612,-0.5512,0.617,-0.1111,dwtdct,0.2,pixelseal
+11,tpr@0.001,crop_mask,shift,11,0.0367,0.8759,-0.56,0.56,-0.1798,dwtdct,0.1556,pixelseal
+11,tpr@0.001,crop,zoom,11,0.8909,0.0,0.68,1.0,0.8667,cin,0.9111,guidance_vs
+11,tpr@0.001,crop,aspect_crop,11,0.7818,0.0003,0.551,1.0,0.7333,trustmark,0.8222,cin
+11,tpr@0.001,crop,pad,11,0.8182,0.0001,0.5198,1.0,0.7778,cin,0.8667,hidden
+11,tpr@0.001,crop,shift,11,0.8074,0.0006,0.4,1.0,0.7641,cin,0.9439,wam
+11 common-147,tpr@0.01,crop_mask,crop,11,0.1273,0.6481,-0.52,0.7085,-0.0667,dwtdct,0.2889,pixelseal
+11 common-147,tpr@0.01,crop_mask,aspect_crop,11,0.1468,0.5322,-0.4894,0.7447,-0.0222,dwtdct,0.3596,pixelseal
+11 common-147,tpr@0.01,crop_mask,pad,11,0.0545,0.8793,-0.5653,0.6,-0.1556,dwtdct,0.2,pixelseal
+11 common-147,tpr@0.01,crop_mask,shift,11,-0.1101,0.6394,-0.7436,0.4783,-0.3596,dwtdct,0.0222,pixelseal
+11 common-147,tpr@0.01,crop,zoom,11,0.9273,0.0,0.75,1.0,0.9111,cin,0.9556,guidance_vs
+11 common-147,tpr@0.01,crop,aspect_crop,11,0.8074,0.0006,0.52,1.0,0.7641,hidden,0.854,gaussian_shading
+11 common-147,tpr@0.01,crop,pad,11,0.7818,0.0003,0.4509,1.0,0.7333,cin,0.8222,guidance_vs
+11 common-147,tpr@0.01,crop,shift,11,0.734,0.0018,0.3791,1.0,0.6742,dwtdct,0.854,wam
+9 common-147,tpr@0.01,crop_mask,crop,9,0.2778,0.3585,-0.5,0.875,0.0714,dwtdct,0.5,pixelseal
+9 common-147,tpr@0.01,crop_mask,aspect_crop,9,0.1409,0.6002,-0.6667,0.8444,-0.0714,dwtdct,0.4001,pixelseal
+9 common-147,tpr@0.01,crop_mask,pad,9,0.1667,0.6122,-0.5862,0.7419,-0.0714,dwtdct,0.3571,pixelseal
+9 common-147,tpr@0.01,crop_mask,shift,9,0.0282,0.9165,-0.7037,0.6774,-0.2546,dwtdct,0.2143,pixelseal
+9 common-147,tpr@0.01,crop,zoom,9,0.8889,0.0002,0.6129,1.0,0.8571,cin,0.9286,guidance_vs
+9 common-147,tpr@0.01,crop,aspect_crop,9,0.8733,0.0012,0.5861,1.0,0.8365,guidance_vs,0.9286,cin
+9 common-147,tpr@0.01,crop,pad,9,0.7778,0.0024,0.3125,1.0,0.7143,cin,0.8571,hidden
+9 common-147,tpr@0.01,crop,shift,9,0.7043,0.0088,0.1846,1.0,0.6183,cin,0.9092,wam

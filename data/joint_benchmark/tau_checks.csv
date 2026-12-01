@@ -1,0 +1,35 @@
+check,value
+"9: paired delta tau (cut - mask) vs pad, 95% CI","+0.611 [+0.00, +1.44]"
+"9: paired delta tau (cut - mask) vs shift, 95% CI","+0.676 [+0.12, +1.48]"
+"9: border by fill, tau with cut (0/255/blur/donor)",+0.592 +0.833 +0.833 +0.833
+"9: border by fill, tau with mask (0/255/blur/donor)",-0.085 +0.111 +0.222 +0.222
+9: subsets where cut beats mask vs pad (TPR),"drop1 9/9, drop2 36/36, drop3 84/84"
+9: subsets where cut beats mask vs shift (TPR),"drop1 9/9, drop2 36/36, drop3 84/84"
+9: subsets where cut beats mask vs pad (bit),"drop1 9/9, drop2 36/36, drop3 81/84"
+9: subsets where cut beats mask vs shift (bit),"drop1 9/9, drop2 36/36, drop3 84/84"
+9: method pairs ordered oppositely by mask and cut,13 / 36
+9: methods with TPR >= 0.995 at black mask 0.5 and 0.25,"5 / 9 (cin, hidden, mbrs, trustmark, wam)"
+"9: without CIN, MBRS, PixelSeal: tau(mask,pad), tau(mask,shift), tau(cut,pad), tau(cut,shift)",+0.600 +0.333 +0.733 +0.467
+9: framing41 tau cut / mask,+0.889 / +0.278
+9: patch_insert tau cut / mask,+0.182 / +0.546
+9: natural-fill mask (cover 0.5 + donor; same chains for all) vs pad / shift / framing,+0.444 / +0.310 / +0.556
+9: natural-fill mask (all cover + donor chains a method has) vs pad / shift / framing,+0.444 / +0.310 / +0.556
+9: rotation (5/15/45) tau cut / mask,+0.611 / -0.111
+9: non-geometric (18 chains) tau cut / mask,+0.056 / +0.667
+"11: paired delta tau (cut - mask) vs pad, 95% CI","+0.727 [+0.13, +1.36]"
+"11: paired delta tau (cut - mask) vs shift, 95% CI","+0.844 [+0.26, +1.49]"
+"11: border by fill, tau with cut (0/255/blur/donor)",+0.697 +0.782 +0.527 +0.855
+"11: border by fill, tau with mask (0/255/blur/donor)",-0.147 -0.018 +0.236 +0.055
+11: subsets where cut beats mask vs pad (TPR),"drop1 11/11, drop2 55/55, drop3 165/165"
+11: subsets where cut beats mask vs shift (TPR),"drop1 11/11, drop2 55/55, drop3 165/165"
+11: subsets where cut beats mask vs pad (bit),"drop1 10/10, drop2 45/45, drop3 120/120"
+11: subsets where cut beats mask vs shift (bit),"drop1 10/10, drop2 45/45, drop3 120/120"
+11: method pairs ordered oppositely by mask and cut,24 / 55
+11: methods with TPR >= 0.995 at black mask 0.5 and 0.25,"6 / 11 (cin, gaussian_shading, hidden, mbrs, trustmark, wam)"
+"11: without CIN, MBRS, PixelSeal: tau(mask,pad), tau(mask,shift), tau(cut,pad), tau(cut,shift)",+0.286 +0.071 +0.714 +0.643
+11: framing41 tau cut / mask,+0.891 / +0.164
+11: patch_insert tau cut / mask,+0.078 / +0.493
+11: natural-fill mask (cover 0.5 + donor; same chains for all) vs pad / shift / framing,+0.200 / +0.110 / +0.309
+11: natural-fill mask (all cover + donor chains a method has) vs pad / shift / framing,+0.200 / +0.110 / +0.309
+11: rotation (5/15/45) tau cut / mask,+0.564 / -0.236
+11: non-geometric (18 chains) tau cut / mask,-0.037 / +0.734

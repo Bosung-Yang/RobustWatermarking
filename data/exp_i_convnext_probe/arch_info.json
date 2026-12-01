@@ -1,0 +1,20 @@
+{
+  "pixelseal": {
+    "extractor_cls": "ConvnextExtractor",
+    "img_size": null,
+    "logit_source": "pixel_decoder.output_upscaling+linear",
+    "n_grn": 18
+  },
+  "videoseal": {
+    "extractor_cls": "ConvnextExtractor",
+    "img_size": null,
+    "logit_source": "pixel_decoder.output_upscaling+linear",
+    "n_grn": 18
+  },
+  "wam": {
+    "extractor_cls": "BaselineWAMExtractor",
+    "img_size": null,
+    "logit_source": "detect_spatial_or_none",
+    "n_grn": 0
+  }
+}

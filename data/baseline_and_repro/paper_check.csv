@@ -1,0 +1,124 @@
+method,attack,metric,reported,ours,diff,n,source
+hidden,Identity,bit_acc,1.0,0.9922,-0.0078,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+hidden,HorizontalFlip,bit_acc,0.69,0.6658,-0.0242,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+hidden,Rotate 5,bit_acc,0.93,0.9231,-0.0069,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+hidden,Rotate 10,bit_acc,0.84,0.8513,0.0113,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+hidden,Rotate 45,bit_acc,0.49,0.4856,-0.0044,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+hidden,Resize 0.32,bit_acc,0.83,0.8355,0.0055,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+hidden,Resize 0.55,bit_acc,0.97,0.9742,0.0042,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+hidden,Crop 0.55,bit_acc,0.57,0.57,0.0,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+hidden,Crop 0.71,bit_acc,0.77,0.7614,-0.0086,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+hidden,Crop 0.84,bit_acc,0.93,0.9159,-0.0141,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+hidden,Brightness 0.5,bit_acc,0.95,0.9321,-0.0179,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+hidden,Brightness 1.5,bit_acc,0.99,0.9885,-0.0015,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+hidden,Contrast 0.5,bit_acc,0.94,0.9244,-0.0156,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+hidden,Contrast 1.5,bit_acc,1.0,0.9911,-0.0089,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+hidden,JPEG 50,bit_acc,0.99,0.9787,-0.0113,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+hidden,JPEG 80,bit_acc,0.99,0.9821,-0.0079,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+hidden,GaussianBlur 5,bit_acc,0.93,0.9335,0.0035,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+hidden,GaussianBlur 13,bit_acc,0.75,0.7465,-0.0035,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+hidden,MedianFilter 5,bit_acc,0.89,0.873,-0.017,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+hidden,PSNR (dB),psnr,30.36,30.63,0.27,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+mbrs,Identity,bit_acc,0.99,0.9818,-0.0082,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+mbrs,HorizontalFlip,bit_acc,0.5,0.4993,-0.0007,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+mbrs,Rotate 5,bit_acc,0.5,0.5011,0.0011,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+mbrs,Rotate 10,bit_acc,0.5,0.5019,0.0019,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+mbrs,Rotate 45,bit_acc,0.5,0.4994,-0.0006,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+mbrs,Resize 0.32,bit_acc,0.9,0.8935,-0.0065,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+mbrs,Resize 0.55,bit_acc,0.97,0.971,0.001,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+mbrs,Crop 0.55,bit_acc,0.5,0.5016,0.0016,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+mbrs,Crop 0.71,bit_acc,0.5,0.499,-0.001,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+mbrs,Crop 0.84,bit_acc,0.5,0.5003,0.0003,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+mbrs,Brightness 0.5,bit_acc,0.96,0.9429,-0.0171,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+mbrs,Brightness 1.5,bit_acc,0.93,0.9149,-0.0151,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+mbrs,Contrast 0.5,bit_acc,0.97,0.9568,-0.0132,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+mbrs,Contrast 1.5,bit_acc,0.93,0.9165,-0.0135,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+mbrs,JPEG 50,bit_acc,0.97,0.9671,-0.0029,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+mbrs,JPEG 80,bit_acc,0.98,0.9764,-0.0036,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+mbrs,GaussianBlur 5,bit_acc,0.96,0.9546,-0.0054,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+mbrs,GaussianBlur 13,bit_acc,0.84,0.8273,-0.0127,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+mbrs,MedianFilter 5,bit_acc,0.93,0.9145,-0.0155,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+mbrs,PSNR (dB),psnr,45.6,46.11,0.51,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+cin,Identity,bit_acc,1.0,1.0,0.0,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+cin,HorizontalFlip,bit_acc,0.5,0.5076,0.0076,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+cin,Rotate 5,bit_acc,0.5,0.4599,-0.0401,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+cin,Rotate 10,bit_acc,0.5,0.506,0.006,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+cin,Rotate 45,bit_acc,0.5,0.4955,-0.0045,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+cin,Resize 0.32,bit_acc,1.0,1.0,0.0,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+cin,Resize 0.55,bit_acc,1.0,1.0,0.0,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+cin,Crop 0.55,bit_acc,0.5,0.4992,-0.0008,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+cin,Crop 0.71,bit_acc,0.5,0.4962,-0.0038,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+cin,Crop 0.84,bit_acc,0.5,0.5045,0.0045,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+cin,Brightness 0.5,bit_acc,1.0,1.0,0.0,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+cin,Brightness 1.5,bit_acc,1.0,0.9997,-0.0003,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+cin,Contrast 0.5,bit_acc,1.0,1.0,0.0,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+cin,Contrast 1.5,bit_acc,1.0,1.0,0.0,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+cin,JPEG 50,bit_acc,0.98,0.9816,0.0016,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+cin,JPEG 80,bit_acc,1.0,0.9991,-0.0009,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+cin,GaussianBlur 5,bit_acc,1.0,1.0,0.0,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+cin,GaussianBlur 13,bit_acc,1.0,0.9999,-0.0001,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+cin,MedianFilter 5,bit_acc,1.0,1.0,0.0,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+cin,PSNR (dB),psnr,44.9,45.03,0.13,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+trustmark,Identity,bit_acc,1.0,0.9991,-0.0009,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+trustmark,HorizontalFlip,bit_acc,1.0,0.9989,-0.0011,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+trustmark,Rotate 5,bit_acc,0.64,0.7741,0.1341,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+trustmark,Rotate 10,bit_acc,0.51,0.5051,-0.0049,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+trustmark,Rotate 45,bit_acc,0.5,0.4965,-0.0035,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+trustmark,Resize 0.32,bit_acc,1.0,0.9989,-0.0011,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+trustmark,Resize 0.55,bit_acc,1.0,0.9991,-0.0009,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+trustmark,Crop 0.55,bit_acc,0.5,0.5018,0.0018,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+trustmark,Crop 0.71,bit_acc,0.55,0.5464,-0.0036,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+trustmark,Crop 0.84,bit_acc,1.0,0.9993,-0.0007,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+trustmark,Brightness 0.5,bit_acc,1.0,0.9962,-0.0038,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+trustmark,Brightness 1.5,bit_acc,0.96,0.9636,0.0036,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+trustmark,Contrast 0.5,bit_acc,1.0,0.9948,-0.0052,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+trustmark,Contrast 1.5,bit_acc,0.96,0.9567,-0.0033,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+trustmark,JPEG 50,bit_acc,0.99,0.9902,0.0002,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+trustmark,JPEG 80,bit_acc,1.0,0.9971,-0.0029,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+trustmark,GaussianBlur 5,bit_acc,1.0,0.9991,-0.0009,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+trustmark,GaussianBlur 13,bit_acc,1.0,0.9986,-0.0014,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+trustmark,MedianFilter 5,bit_acc,1.0,0.9981,-0.0019,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+trustmark,PSNR (dB),psnr,42.09,42.45,0.36,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+wam,Identity,bit_acc,1.0,1.0,0.0,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+wam,HorizontalFlip,bit_acc,1.0,1.0,0.0,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+wam,Rotate 5,bit_acc,0.99,0.9908,0.0008,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+wam,Rotate 10,bit_acc,0.77,0.8313,0.0613,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+wam,Rotate 45,bit_acc,0.5,0.5105,0.0105,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+wam,Resize 0.32,bit_acc,1.0,0.9999,-0.0001,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+wam,Resize 0.55,bit_acc,1.0,1.0,0.0,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+wam,Crop 0.55,bit_acc,0.98,0.9761,-0.0039,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+wam,Crop 0.71,bit_acc,0.99,0.9909,0.0009,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+wam,Crop 0.84,bit_acc,1.0,0.9946,-0.0054,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+wam,Brightness 0.5,bit_acc,1.0,0.9999,-0.0001,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+wam,Brightness 1.5,bit_acc,1.0,0.9996,-0.0004,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+wam,Contrast 0.5,bit_acc,1.0,0.9999,-0.0001,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+wam,Contrast 1.5,bit_acc,1.0,0.9994,-0.0006,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+wam,JPEG 50,bit_acc,0.99,0.9886,-0.0014,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+wam,JPEG 80,bit_acc,1.0,0.9994,-0.0006,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+wam,GaussianBlur 5,bit_acc,1.0,1.0,0.0,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+wam,GaussianBlur 13,bit_acc,1.0,0.9999,-0.0001,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+wam,MedianFilter 5,bit_acc,1.0,1.0,0.0,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+wam,PSNR (dB),psnr,39.86,38.89,-0.97,500,VideoSeal (arXiv 2412.09492) Table 9 COCO / Table 5 PSNR
+videoseal,Identity,bit_acc,0.99,0.9978,0.0078,500,"PixelSeal (arXiv 2512.16874) Table 1 (SA-1b) / Table 2 (PSNR, Meta AI images)"
+videoseal,PSNR (dB),psnr,48.7,44.99,-3.71,500,"PixelSeal (arXiv 2512.16874) Table 1 (SA-1b) / Table 2 (PSNR, Meta AI images)"
+pixelseal,Identity,bit_acc,1.0,0.9989,-0.0011,500,"PixelSeal (arXiv 2512.16874) Table 1 (SA-1b) / Table 2 (PSNR, Meta AI images)"
+pixelseal,PSNR (dB),psnr,48.9,46.01,-2.89,500,"PixelSeal (arXiv 2512.16874) Table 1 (SA-1b) / Table 2 (PSNR, Meta AI images)"
+treering,Clean,auc,1.0,1.0,0.0,100,"Tree-Ring (arXiv 2305.20030) Table 2, Tree-Ring_Rings, SD v2 (AUC)"
+treering,Rotation 75,auc,0.935,0.9751,0.0401,100,"Tree-Ring (arXiv 2305.20030) Table 2, Tree-Ring_Rings, SD v2 (AUC)"
+treering,JPEG 25,auc,0.999,0.9986,-0.0004,100,"Tree-Ring (arXiv 2305.20030) Table 2, Tree-Ring_Rings, SD v2 (AUC)"
+treering,Crop&Scale 0.75,auc,0.961,0.9931,0.0321,100,"Tree-Ring (arXiv 2305.20030) Table 2, Tree-Ring_Rings, SD v2 (AUC)"
+treering,Blur r=4,auc,0.999,0.9995,0.0005,100,"Tree-Ring (arXiv 2305.20030) Table 2, Tree-Ring_Rings, SD v2 (AUC)"
+treering,Noise std=0.1,auc,0.944,0.9572,0.0132,100,"Tree-Ring (arXiv 2305.20030) Table 2, Tree-Ring_Rings, SD v2 (AUC)"
+treering,ColorJitter 6,auc,0.983,0.9926,0.0096,100,"Tree-Ring (arXiv 2305.20030) Table 2, Tree-Ring_Rings, SD v2 (AUC)"
+treering,Avg (incl. clean),auc,0.975,0.988,0.013,,"Tree-Ring (arXiv 2305.20030) Table 2, Tree-Ring_Rings, SD v2 (AUC)"
+gaussian_shading,No attack,bit_acc,0.9999,1.0,0.0001,100,"Gaussian Shading (arXiv 2404.04956) Table 6, SD v2.1 (bit accuracy)"
+gaussian_shading,JPEG 25,bit_acc,0.9872,0.984,-0.0032,100,"Gaussian Shading (arXiv 2404.04956) Table 6, SD v2.1 (bit accuracy)"
+gaussian_shading,RandCrop 0.6,bit_acc,0.9669,0.9748,0.0079,100,"Gaussian Shading (arXiv 2404.04956) Table 6, SD v2.1 (bit accuracy)"
+gaussian_shading,RandDrop 0.8,bit_acc,0.9649,0.9623,-0.0026,100,"Gaussian Shading (arXiv 2404.04956) Table 6, SD v2.1 (bit accuracy)"
+gaussian_shading,GauBlur r=4,bit_acc,0.9858,0.9795,-0.0063,100,"Gaussian Shading (arXiv 2404.04956) Table 6, SD v2.1 (bit accuracy)"
+gaussian_shading,MedFilter k=7,bit_acc,0.999,0.9969,-0.0021,100,"Gaussian Shading (arXiv 2404.04956) Table 6, SD v2.1 (bit accuracy)"
+gaussian_shading,GauNoise 0.05,bit_acc,0.9592,0.9573,-0.0019,100,"Gaussian Shading (arXiv 2404.04956) Table 6, SD v2.1 (bit accuracy)"
+gaussian_shading,S&P 0.05,bit_acc,0.9385,0.9273,-0.0112,100,"Gaussian Shading (arXiv 2404.04956) Table 6, SD v2.1 (bit accuracy)"
+gaussian_shading,Resize 0.25,bit_acc,0.9976,0.9953,-0.0023,100,"Gaussian Shading (arXiv 2404.04956) Table 6, SD v2.1 (bit accuracy)"
+gaussian_shading,Brightness 6,bit_acc,0.9527,0.9592,0.0065,100,"Gaussian Shading (arXiv 2404.04956) Table 6, SD v2.1 (bit accuracy)"
+gaussian_shading,Adversarial avg (excl. None),bit_acc,0.9724,0.9707,-0.0017,,"Gaussian Shading (arXiv 2404.04956) Table 6, SD v2.1 (bit accuracy)"

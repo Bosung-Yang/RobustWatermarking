@@ -1,0 +1,31 @@
+# Tested with Python 3.12. Install PyTorch with CUDA first (tested: torch 2.14.1 / torchvision 0.29.1, CUDA 12.6):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+# The versions below are the ones the released results were produced with.
+numpy==2.5.2
+pandas==3.0.6
+scipy==1.18.1
+matplotlib==3.11.2
+opencv-python==5.0.0.93
+scikit-image==0.26.0
+pillow==12.3.0
+PyYAML==6.0.3
+tqdm==4.70.1
+
+# watermarking methods (DWT-DCT, VideoSeal code base and TorchScript baselines)
+invisible-watermark==0.2.0
+omegaconf==2.4.0
+einops==0.8.2
+timm==0.9.16
+lpips==0.1.4
+pytorch-msssim==1.0.0
+safetensors==0.8.0
+PyWavelets==1.10.0
+
+# data preparation and in-generation methods (Stable Diffusion 2.1 base)
+datasets==5.1.0
+av==19.0.1
+pycocotools==2.0.11
+diffusers==0.41.0
+transformers==5.20.2
+accelerate==1.15.0
+huggingface_hub==1.33.0

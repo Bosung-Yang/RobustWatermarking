@@ -1,0 +1,130 @@
+# wmbench default configuration.
+# Paths are filled in by the notebook (Drive locations); everything else can be edited here.
+
+data:
+  n_covers: 500        # post-hoc evaluation images (COCO val2017, 512x512 center crops)
+  n_donors: 200        # disjoint, never-watermarked images used by patch_insert / paste_into_host
+  n_prompts: 300       # prompts for in-generation methods (Stable-Diffusion-Prompts, test split)
+  size: 512
+
+# Per-method constructor arguments (see wmbench/methods/*.py).
+methods:
+  posthoc: [videoseal, pixelseal, trustmark, wam, hidden, mbrs, cin, dwtdct]
+  generative: [treering, gaussian_shading, guidance_vs]
+  kwargs:
+    dwtdct: {nbits: 48}
+    treering: {steps: 50, inv_steps: 50}
+    gaussian_shading: {steps: 50, inv_steps: 50}
+    # calibrated in exp1 (v2); official default wm_scale=250
+    guidance_vs: {steps: 25, guided_steps: 15, wm_scale: 500.0}
+
+# Attack grids. "full" for cheap (post-hoc) detectors, "lite" for detectors that need
+# DDIM inversion (Tree-Ring, Gaussian Shading: ~50 UNet passes per detection).
+attacks:
+  full:
+    identity: true
+    singles:
+      jpeg: {q: [95, 90, 80, 70, 50, 30]}
+      resize: {scale: [0.9, 0.75, 0.5, 0.3]}
+      # three published definitions of "crop" (keep = fraction of the area kept):
+      crop: {keep: [0.9, 0.75, 0.5, 0.25, 0.1], position: [random]}  # real crop (Guidance WM)
+      crop_mask: {keep: [0.75, 0.5, 0.25], position: [random]}       # zero outside (Gaussian Shading)
+      crop_resize: {keep: [0.75, 0.5, 0.25], position: [random]}     # crop + resize back (Tree-Ring)
+      patch_insert: {area: [0.01, 0.05, 0.1, 0.25], source: [donor]} # ad insertion
+      paste_into_host: {area: [0.1, 0.25, 0.5]}                      # watermarked fragment inside a real image
+      gaussian_blur: {sigma: [0.5, 1.0, 2.0]}
+      gaussian_noise: {sigma: [5, 10, 20]}
+      salt_pepper: {p: [0.01, 0.05]}
+      brightness: {factor: [0.5, 1.5]}
+      contrast: {factor: [0.5, 1.5]}
+      rotate: {deg: [5, 15, 45]}
+    # four distortions common on piracy sites (Yang et al., IEEE Access 2023), every ordered pair and triple
+    compositions:
+      ops:
+        - {name: patch_insert, area: 0.05, source: donor}
+        - {name: crop, keep: 0.75, position: random}
+        - {name: resize, scale: 0.75}
+        - {name: jpeg, q: 80}
+      lengths: [2, 3]
+  lite:
+    identity: true
+    singles:
+      jpeg: {q: [90, 50]}
+      resize: {scale: [0.75, 0.5]}
+      crop: {keep: [0.75, 0.5, 0.25], position: [random]}
+      crop_mask: {keep: [0.75, 0.5, 0.25], position: [random]}
+      crop_resize: {keep: [0.75, 0.5, 0.25], position: [random]}
+      patch_insert: {area: [0.05, 0.25], source: [donor]}
+      paste_into_host: {area: [0.25]}
+      gaussian_blur: {sigma: [1.0]}
+      gaussian_noise: {sigma: [10]}
+      rotate: {deg: [15]}
+    compositions:
+      ops:
+        - {name: patch_insert, area: 0.05, source: donor}
+        - {name: crop, keep: 0.75, position: random}
+        - {name: resize, scale: 0.75}
+        - {name: jpeg, q: 80}
+      lengths: [2]
+
+  # crop study (the paper's 149 chains): translation / zoom / occlusion+fill, composites, realistic edits.
+  # Black-mask and random real-crop names match exp1 so earlier rows stay comparable.
+  crop_study:
+    identity: true
+    singles:
+      shift: {dx: [1, 2, 3, 4, 6, 8, 12, 16, 32, 64]}
+      zoom: {z: [1.005, 1.01, 1.02, 1.03, 1.05, 1.1, 1.2, 1.41, 2.0]}
+      crop_mask: {keep: [0.75, 0.5, 0.25], position: [random], fill: [128, 255, mean, noise, black_noise, blur, donor, cover]}
+      crop: {keep: [0.99, 0.98, 0.95, 0.9, 0.81, 0.75, 0.6, 0.5, 0.36, 0.25, 0.1], position: [random, center]}
+      crop_pad: {keep: [0.75, 0.5], position: [random], anchor: [topleft, center], fill: [0, 255, donor]}
+      pad: {frac: [0.01, 0.02, 0.05, 0.1, 0.2], fill: [255, 0, blur, donor]}
+      trim: {px: [1, 2, 4, 8, 16, 32], side: [left]}
+      paste_into_host: {area: [0.1, 0.25, 0.5, 0.75]}
+      aspect_crop: {ratio: [0.8, 1.778, 0.5625]}
+      story: {fill: [255, 0, blur]}
+      screenshot: {scale: [0.6, 0.8]}
+      collage: {grid: [2]}
+      patch_insert: {area: [0.05, 0.2], source: [solid, donor]}
+    extra:
+      - [{name: shift, dx: 2, mode: roll}]
+      - [{name: shift, dx: 8, mode: roll}]
+      - [{name: crop_mask, keep: 0.9, position: random}]
+      - [{name: crop_mask, keep: 0.75, position: random}]
+      - [{name: crop_mask, keep: 0.5, position: random}]
+      - [{name: crop_mask, keep: 0.25, position: random}]
+      - [{name: crop_mask, keep: 0.1, position: random}]
+      - [{name: crop_mask, keep: 0.9, position: random, fill: 128}]
+      - [{name: crop_mask, keep: 0.1, position: random, fill: 128}]
+      - [{name: crop_mask, keep: 0.9, position: random, fill: donor}]
+      - [{name: crop_mask, keep: 0.1, position: random, fill: donor}]
+      - [{name: crop, keep: 0.9, position: corner}]
+      - [{name: crop, keep: 0.5, position: corner}]
+      - [{name: trim, px: 2, side: right}]
+      - [{name: trim, px: 8, side: right}]
+      - [{name: trim, px: 32, side: right}]
+      - [{name: trim, px: 2, side: all}]
+      - [{name: trim, px: 5, side: all}]
+      - [{name: aspect_crop, ratio: 0.8}, {name: jpeg, q: 80}]
+      - [{name: aspect_crop, ratio: 1.778}, {name: jpeg, q: 80}]
+      - [{name: aspect_crop, ratio: 0.5625}, {name: jpeg, q: 80}]
+      - [{name: story, fill: 255}, {name: jpeg, q: 80}]
+      - [{name: story, fill: blur}, {name: jpeg, q: 80}]
+      - [{name: screenshot, scale: 0.6}, {name: jpeg, q: 80}]
+      - [{name: screenshot, scale: 0.8}, {name: jpeg, q: 80}]
+      - [{name: collage, grid: 2}, {name: jpeg, q: 80}]
+      - [{name: trim, px: 2, side: all}, {name: jpeg, q: 80}]
+      - [{name: patch_insert, area: 0.2, source: donor}, {name: jpeg, q: 80}]
+  crop_study_lite:
+    identity: true
+    singles:
+      shift: {dx: [2, 8, 16]}
+      zoom: {z: [1.02, 1.1]}
+      crop: {keep: [0.5], position: [random, center]}
+      pad: {frac: [0.05], fill: [255]}
+      aspect_crop: {ratio: [0.8]}
+      story: {fill: [255]}
+    extra:
+      - [{name: crop_mask, keep: 0.5, position: random}]
+      - [{name: crop_mask, keep: 0.5, position: random, fill: donor}]
+      - [{name: crop_mask, keep: 0.5, position: random, fill: cover}]
+      - [{name: crop_pad, keep: 0.5, position: random, anchor: topleft, fill: 0}]

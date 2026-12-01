@@ -1,0 +1,11 @@
+,psnr_vs_wm,psnr_vs_wm,psnr_vs_cover,psnr_vs_cover
+,mean,min,mean,min
+method,,,,
+cin,43.91,40.1,41.38,38.82
+mbrs,43.94,40.1,41.87,38.44
+dwtdct,43.9,40.24,36.83,33.32
+hidden,43.27,39.98,30.4,29.9
+trustmark,43.92,40.08,40.08,36.85
+wam,43.95,40.13,37.76,34.22
+videoseal,43.92,40.09,41.45,37.33
+pixelseal,43.94,40.09,41.84,38.03

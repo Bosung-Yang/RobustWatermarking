@@ -1,0 +1,12 @@
+,diag,x_only,y_only
+cin,2.723,3.106,3.142
+dwtdct,0.489,5.236,5.293
+gaussian_shading,5.061,6.048,6.198
+guidance_vs,inf,inf,inf
+hidden,inf,inf,inf
+mbrs,2.309,3.012,3.639
+pixelseal,inf,inf,inf
+treering,inf,29.187,inf
+trustmark,48.842,inf,58.278
+videoseal,inf,inf,inf
+wam,inf,inf,inf
